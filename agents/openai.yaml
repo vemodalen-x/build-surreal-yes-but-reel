@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Surreal YES/BUT Reels"
+  short_description: "Turn travel photos into surreal YES/BUT reels"
+  default_prompt: "Use $build-surreal-yes-but-reel to turn a folder of travel photos into a coherent surreal YES/BUT image series, 4K Reel, cover, and captions."
